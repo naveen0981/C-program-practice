@@ -1,0 +1,10 @@
+#include<stdio.h>
+int main()
+{
+    int a;
+    int cube;
+    printf("Enter a number: ");
+    scanf("%d",&a);
+    cube=a*a*a;
+    printf("cube = %d ",cube);
+}
