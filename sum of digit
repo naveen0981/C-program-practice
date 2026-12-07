@@ -1,0 +1,10 @@
+#include<stdio.h>
+int main()
+{
+    int a;
+    int sum;
+    printf("Enter num: ");
+    scanf("%d",&a);
+    sum=(a%10)+(a/10%10)+(a/100);
+    printf("sum of digit =%d",sum);
+}
