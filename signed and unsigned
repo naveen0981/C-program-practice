@@ -1,0 +1,12 @@
+#include <stdio.h>
+
+int main() 
+{
+    signed int a=-100;
+    unsigned int b=128;
+    printf("signed value = %d\n",a);
+    printf("unsigned value = %u\n",b);
+    return 0;
+}
+
+    
