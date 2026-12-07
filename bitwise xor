@@ -1,0 +1,27 @@
+/*Bitwise XOR (^)
+Rule:
+A	B	A ^ B
+0	0	0
+0	1	1
+1	0	1
+1	1	0
+
+
+Example:*/
+#include<stdio.h>
+int main()
+{
+    int a=5,b=3;
+
+    printf("%d",a^b);
+
+    return 0;
+}
+/*
+Logic:
+5 = 0101
+3 = 0011
+---------
+    0110
+
+Output: 6*/
