@@ -1,0 +1,26 @@
+/*Left Shift (<<)
+Left shift moves bits towards the left.
+
+Example:*/
+#include<stdio.h>
+int main()
+{
+    int a=5;
+
+    printf("%d",a<<2);
+
+    return 0;
+}
+/*
+Logic:
+5 = 00000101
+
+After << 1 = 00001010 = 10
+
+After << 2 = 00010100 = 20
+
+Output: 20
+
+For positive integers, when the result is representable:
+
+(a << n = a × 2ⁿ) this is formula remaind it*/
