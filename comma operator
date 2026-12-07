@@ -1,0 +1,16 @@
+#include<stdio.h>
+int main()
+{
+    int a=(10,20);
+    printf("%d",a);
+    return 0;
+}
+
+
+
+
+
+
+/*
+ bracket kulla iruntha last digit edukku
+bracket podalana first digit edukku*/
