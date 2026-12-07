@@ -1,0 +1,11 @@
+#include<stdio.h>
+int main()
+{
+    char a;
+    printf("Enter your first letter: ");
+    scanf("%c",&a);
+    printf("your first letter is %c",a);
+    return 0;
+}
+    
+  
