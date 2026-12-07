@@ -1,0 +1,26 @@
+/*Right Shift (>>)
+Right shift moves bits towards the right.
+
+Example:*/
+#include<stdio.h>
+int main()
+{
+    int a=20;
+
+    printf("%d",a>>2);
+
+    return 0;
+}
+/*
+Logic:
+20 = 00010100
+
+After >> 1 = 00001010 = 10
+
+After >> 2 = 00000101 = 5
+
+Output: 5
+
+For positive integers:
+
+(a >> n = a / 2ⁿ) this is formula of division*/
