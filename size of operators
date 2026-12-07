@@ -1,0 +1,13 @@
+#include<stdio.h>
+int main()
+{
+    int a=5;
+    char b='N';
+    float c=10.5;
+    double d=10.555;
+    printf("%d\n",sizeof(a));
+    printf("%d\n",sizeof(b));
+    printf("%d\n",sizeof(c));
+    printf("%d\n",sizeof(d));
+    return 0;
+}
