@@ -1,0 +1,84 @@
+#include<stdio.h>
+int main()
+{
+    int n;
+    int rem;
+    int reverse=0;
+    printf("Enter a num: ");
+    scanf("%d",&n);
+    while(n>0)
+        {
+            rem=n%10;
+            reverse=reverse*10+rem;
+            n=n/10;
+        }
+    printf("reverse = %d",reverse);
+    return 0;
+    
+}
+/*
+
+Logic 1: Last digit எடுப்பது
+rem = a % 10;
+
+Example:
+a = 1234
+
+rem = 1234 % 10
+rem = 4
+
+கடைசி இலக்கமான 4 கிடைத்துவிட்டது.
+Logic 2: Reverse உருவாக்குவது
+rev = rev * 10 + rem;
+
+இதுதான் Reverse Number-ல் மிக முக்கியமான Logic.
+
+ஏன் rev * 10 செய்கிறோம்?
+
+ஏற்கனவே உள்ள எண்ணை ஒரு இடம் இடதுபுறம் நகர்த்தி, புதிய இலக்கத்தை கடைசியில் சேர்க்கிறோம்.
+
+Example:
+Initially rev = 0
+
+rev = 0 * 10 + 4
+rev = 4
+
+அடுத்த இலக்கம் 3 வந்தால்:
+rev = 4 * 10 + 3
+rev = 43
+
+அடுத்த இலக்கம் 2 வந்தால்:
+rev = 43 * 10 + 2
+rev = 432
+
+அடுத்த இலக்கம் 1 வந்தால்:
+rev = 432 * 10 + 1
+rev = 4321
+
+Logic 3: Last digit Remove செய்வது
+a = a / 10;
+
+Example:
+1234 / 10 = 123
+123 / 10  = 12
+12 / 10   = 1
+1 / 10    = 0
+
+4. Complete Dry Run
+Input = 1234
+
+Initially:
+a = 1234
+rev = 0
+
+Iteration	a	rem = a % 10	rev = rev * 10 + rem
+1	1234	4	4
+2	123	3	43
+3	12	2	432
+4	1	1	4321
+
+
+When a = 0, loop stops.
+
+Output:
+Reverse = 4321*/
