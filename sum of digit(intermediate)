@@ -1,0 +1,83 @@
+#include<stdio.h>
+int main()
+{
+    int x;
+    int rem;
+    int sum=0;
+    printf("Enter a number = ");
+    scanf("%d",&x);
+    while(x>0)
+        {
+    rem=x%10;
+    sum=sum+rem;
+    x=x/10;
+        }
+    printf("SUM = %d",sum);
+    return 0;
+    
+}
+
+
+
+/*
+How does the while loop work?
+Input: 1234
+
+Initially:
+a = 1234;
+sum = 0;
+
+First iteration
+rem = a % 10;
+
+Calculation:
+rem = 1234 % 10
+rem = 4
+
+Next:
+sum = sum + rem;
+sum = 0 + 4;
+sum = 4;
+
+Next:
+a = a / 10;
+a = 1234 / 10;
+a = 123;
+
+Now a = 123.
+Second iteration
+Condition: 123 > 0 → TRUE.
+rem = 123 % 10 = 3
+sum = 4 + 3 = 7
+a = 123 / 10 = 12
+
+Third iteration
+Condition: 12 > 0 → TRUE.
+rem = 12 % 10 = 2
+sum = 7 + 2 = 9
+a = 12 / 10 = 1
+
+Fourth iteration
+Condition: 1 > 0 → TRUE.
+rem = 1 % 10 = 1
+sum = 9 + 1 = 10
+a = 1 / 10 = 0
+
+Fifth iteration
+Condition:
+while(a>0)
+
+0 > 0 → FALSE.
+
+Loop stops!
+4. Complete Dry Run Table
+Iteration	a	rem = a % 10	sum	a = a / 10
+1	1234	4	4	123
+2	123	3	7	12
+3	12	2	9	1
+4	1	1	10	0
+5	0	-	10	Loop stops
+
+
+Output:
+sum = 10*/
