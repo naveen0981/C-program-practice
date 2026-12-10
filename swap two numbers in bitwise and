@@ -1,0 +1,76 @@
+#include<stdio.h>
+int main()
+{
+    int a;
+    int b;
+    printf("Enter a first number: ");
+    scanf("%d",&a);
+    printf("Enter a second number: ");
+    scanf("%d",&b);
+    a=a^b;
+    b=a^b;
+    a=a^b;
+    printf("A = %d \n",a);
+    printf("B = %d ",b);
+    return 0;
+}  
+
+
+
+/*
+a = 5
+b = 3
+
+Binary conversion:
+a = 5 = 0101
+b = 3 = 0011
+
+Step 1:
+a=a^b;
+
+Calculation:
+a = 0101
+b = 0011
+    ----
+    0110 = 6
+
+Now:
+a = 6
+b = 3
+
+Step 2:
+b=a^b;
+
+Calculation:
+a = 0110
+b = 0011
+    ----
+    0101 = 5
+
+Now:
+a = 6
+b = 5
+
+Original a value is now stored in b.
+
+Step 3:
+a=a^b;
+
+Calculation:
+a = 0110
+b = 0101
+    ----
+    0011 = 3
+
+Now:
+a = 3
+b = 5
+
+Original b value is now stored in a.
+4. Final Output
+Input:
+Enter two numbers: 5 3
+
+Output:
+a = 3
+b = 5*/
