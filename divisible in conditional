@@ -1,0 +1,9 @@
+#include<stdio.h>
+int main()
+{
+    int a;
+    printf("Enter a number: ");
+    scanf("%d",&a);
+    (a%5==0)?printf("Divisible"):printf("Not Divisible");
+    return 0;
+}
