@@ -1,0 +1,15 @@
+#include<stdio.h>
+int main()
+{
+    int a;
+   int b;
+    int c;
+    printf("Enter a first number: ");
+    scanf("%d",&a);
+    printf("Enter a second number: ");
+    scanf("%d",&b);
+    printf("Enter a third number: ");
+    scanf("%d",&c);
+    (a<b&&a<c)?printf("A is Smallest"):(b<c)?printf("B is Smallest"):printf("C is Smallest");
+    return 0;
+}
