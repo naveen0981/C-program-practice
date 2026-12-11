@@ -1,0 +1,15 @@
+#include<stdio.h>
+int main()
+{
+    int a=5;
+
+    a<<=2;
+
+    printf("Left shift = %d\n",a);
+
+    a>>=1;
+
+    printf("Right shift = %d",a);
+
+    return 0;
+}
