@@ -1,0 +1,26 @@
+#include<stdio.h>
+int main()
+{
+    int a;
+    printf("Enter number: ");
+    scanf("%d",&a);
+
+    if(a>=0 && a<=9)
+    {
+        printf("One Digit");
+    }
+    else if(a>=10 && a<=99)
+    {
+        printf("Two Digit");
+    }
+    else if(a>=100 && a<=999)
+    {
+        printf("Three Digit");
+    }
+    else
+    {
+        printf("More than Three Digits");
+    }
+
+    return 0;
+}
