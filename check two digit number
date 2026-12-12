@@ -1,0 +1,14 @@
+#include<stdio.h>
+int main()
+{
+    int a;
+    printf("Enter number: ");
+    scanf("%d",&a);
+
+    if(a>=10 && a<=99)
+    {
+        printf("Two Digit Number");
+    }
+
+    return 0;
+}
