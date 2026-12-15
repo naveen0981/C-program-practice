@@ -1,0 +1,48 @@
+#include<stdio.h>
+int main()
+{
+    int x;
+    int y;
+    char opt;
+    printf("Enter a first value: ");
+    scanf("%d",&x);
+    printf("Enter a second value: ");
+    scanf("%d",&y);
+    printf("Enter a operator (+,-,*,/,%): ");
+    scanf(" %c",&opt);
+    if(opt=='+')
+    {
+        printf("Addition = %d",x+y);
+    }
+    else if(opt=='-')
+    {
+        printf("Subtraction = %d",x-y);
+    }
+    else if(opt=='*')
+    {
+        printf("Multiplication = %d",x*y);
+    }
+    else if(opt=='/')
+    {
+        if(y!=0)
+        {
+            printf("Division = %d",x/y);
+        }
+        else
+        {
+            printf("Cannot div by zero");
+        }
+    }
+    else if(opt=='%') 
+    {
+        if(y!=0)
+        {
+            printf("Modulus = %d",x%y);
+        }
+        else
+        {
+            printf("Cannot div by o");
+        }
+    }
+    return 0;
+}
