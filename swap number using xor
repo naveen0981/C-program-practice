@@ -1,0 +1,15 @@
+#include<stdio.h>
+int main()
+{
+    int a;
+    int b;
+    printf("Enter a two numbers: ");
+    scanf("%d%d",&a,&b);
+    a=a^b;
+    b=a^b;
+    a=a^b;
+    printf("Ater Swapping:\n");
+    printf("a=%d\n",a);
+    printf("b=%d",b);
+    return 0;
+}
