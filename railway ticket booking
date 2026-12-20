@@ -1,0 +1,55 @@
+#include <stdio.h>
+
+int main()
+{
+    int choice, tickets;
+    int price;
+
+    printf("===== RAILWAY BOOKING =====\n");
+    printf("1. Chennai - Rs.500\n");
+    printf("2. Madurai - Rs.350\n");
+    printf("3. Coimbatore - Rs.400\n");
+    printf("4. Trichy - Rs.250\n");
+
+    printf("Select Destination: ");
+    scanf("%d", &choice);
+
+    switch(choice)
+    {
+        case 1:
+            price = 500;
+            break;
+
+        case 2:
+            price = 350;
+            break;
+
+        case 3:
+            price = 400;
+            break;
+
+        case 4:
+            price = 250;
+            break;
+
+        default:
+            printf("Invalid Destination");
+            return 0;
+    }
+
+    printf("Enter Number of Tickets: ");
+    scanf("%d", &tickets);
+
+    if(tickets <= 0)
+    {
+        printf("Invalid Ticket Quantity");
+        return 0;
+    }
+
+    printf("\n===== TICKET DETAILS =====\n");
+    printf("Ticket Price: Rs.%d\n", price);
+    printf("Total Tickets: %d\n", tickets);
+    printf("Total Amount: Rs.%d", price * tickets);
+
+    return 0;
+}
