@@ -1,0 +1,30 @@
+#include<stdio.h>
+int main()
+{
+    int choice;
+    printf("1.Basic Plan - Rs.199\n");
+    printf("2.Smart Plan - Rs.299\n");
+    printf("3.Premium Plan - Rs.399\n");
+    printf("4.Unlimited plan - Rs.599\n");
+    printf("Select your plan: ");
+    scanf("%d",&choice);
+    switch(choice)
+        {
+            case 1:
+            printf("Basic plan Selected - Rs.199");
+            break;
+            case 2:
+            printf("Smart plan Selected - Rs.299");
+            break;
+            case 3:
+            printf("Premium Plan Selected - Rs.399");
+            break;
+            case 4:
+            printf("Unlimited Plan Selected - Rs.599");
+            break;
+            default:
+            printf("Invalid Output");
+            break;
+        }
+    return 0;
+}
