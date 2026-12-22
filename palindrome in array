@@ -1,0 +1,31 @@
+#include<stdio.h>
+int main()
+{
+    int arr[]={82,21,3,67,181};
+    int n=sizeof arr/sizeof arr[0];
+    printf("Array Elements = %d\n",n);
+    int i;
+    int x;
+    int r;
+    int s;
+   for(i=0;i<n;i++)
+       {
+           x=arr[i];
+           s=0;
+           while(x>0)
+               {
+                   r=x%10;
+                   s=s*10+r;
+                   x=x/10;
+               }
+           if(arr[i]==s)
+           {
+               printf("palindrome = %d\n",arr[i]);
+           }
+           else
+           {
+               printf("Not palindrome = %d\n",arr[i]);
+           }
+       }
+    return 0;
+}
