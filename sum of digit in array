@@ -1,0 +1,29 @@
+#include <stdio.h>
+
+int main()
+{
+    int arr[] = {123, 456, 789};
+
+    int n = sizeof(arr) / sizeof(arr[0]);
+
+    int i, x, r, s;
+
+    printf("Array Elements = %d\n", n);
+
+    for(i = 0; i < n; i++)
+    {
+        x = arr[i];
+        s = 0;
+
+        while(x > 0)
+        {
+            r = x % 10;
+            s = s + r;
+            x = x / 10;
+        }
+
+        printf("%d = %d\n", arr[i], s);
+    }
+
+    return 0;
+}
