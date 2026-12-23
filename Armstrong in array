@@ -1,0 +1,36 @@
+#include <stdio.h>
+
+int main()
+{
+    int arr[] = {153, 43, 33, 143};
+
+    int n = sizeof(arr) / sizeof(arr[0]);
+
+    printf("Array Elements = %d\n", n);
+
+    int i, b, s, a;
+
+    for(i = 0; i < n; i++)
+    {
+        a = arr[i];
+        s = 0;
+
+        while(a > 0)
+        {
+            b = a % 10;
+            s = s + (b * b * b);
+            a = a / 10;
+        }
+
+        if(arr[i] == s)
+        {
+            printf("Armstrong Number = %d\n", arr[i]);
+        }
+        else
+        {
+            printf("Not an Armstrong Number = %d\n", arr[i]);
+        }
+    }
+
+    return 0;
+}
