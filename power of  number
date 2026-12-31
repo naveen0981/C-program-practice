@@ -1,0 +1,13 @@
+#include<stdio.h>
+int main()
+{
+    int b,p,i,r=1;
+    printf("Enter a two numbers: ");
+    scanf("%d%d",&p,&b);
+    for(i=1;i<=p;i++)
+        {
+            r=r*b;
+        }
+    printf("Answer = %d",r);
+    return 0;
+}
